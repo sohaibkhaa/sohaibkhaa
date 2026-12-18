@@ -2,7 +2,7 @@
 ![Mobile application development](https://github.com/sohaibkhaa/sohaibkhaa/blob/main/banner.png)
 
 ## About me
-I'm Sohaib with 6 years of experience in Android application development. I really enjoy learning new languages and frameworks.
+I'm Sohaib with 8 years of experience in Mobile application development. I really enjoy learning new languages and frameworks.
 
 ## Skills and Experience
 
